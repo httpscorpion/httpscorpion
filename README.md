@@ -10,7 +10,7 @@
 - 🗺️ **Location:** Portugal  
 
 <p align="center">
-  <img src="https://discord.c99.nl/widget/theme-4/373186714996310026.png" /><br>
+  <img src="https://statusbanner.com/banner/minimal-dark/373186714996310026.svg?hideTag=1&hideBadges=1&showUsername=1" /><br>
   <img src="https://komarev.com/ghpvc/?username=httpscorpion&color=blue" alt="Profile views" />
 </p>
 
